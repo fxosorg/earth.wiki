@@ -1,6 +1,6 @@
 ## Firefox OS Community Wiki
 
-コミュニティで知識やアイデアを共有するためのメモスペースです
+キツネさんの巣穴です。キツネさんたち (コミュニティメンバー) がおやつ (知識やアイデア) を持ち合ってお庭で遊び回る (Hacking する) ためのスペースとしてご利用ください。
 
 ### 書斎 (資料集)
 * [Firefox OS に関する講演スライドや資料](https://github.com/fxosorg/earth/wiki/Library)
