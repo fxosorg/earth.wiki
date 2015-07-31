@@ -15,10 +15,16 @@
   * [Next step of Firefox OS - by dynamis](http://www.slideshare.net/dynamis/next-step-of-firefox-os)
   * [20150727 Development tools for Firefox OS apps - by Chiko](http://www.slideshare.net/chikoski/20150727-development-tools-for-firefox-os-apps)
   * [きつねさんでもわかる Firefox OS  コードリーディング入門 - by Sakamaki](http://www.slideshare.net/MizuhoSakamaki/firefox-os-50973794)
-* [関東 Firefox OS 勉強会 11th](https://firefox-os.doorkeeper.jp/events/23959)
+* 2015/07/04: [HTML5 Conference in Kagoshima](http://kagoshima.html5j.org/html5conference.2015/)
+  * [Firefox Ecosystem in Kagoshima - by dynamis](http://www.slideshare.net/dynamis/firefox-ecosystem-in-kagoshima)
+* 2015/06/13: [OSC 北海道](http://www.ospn.jp/osc2015-do/)
+  * [Firefox Ecosystem](http://www.slideshare.net/dynamis/firefox-ecosystem)
+* 2015/05/29: [関東 Firefox OS 勉強会 11th](https://firefox-os.doorkeeper.jp/events/23959)
   * Fx0 とロック画面アプリの話だったはず。。。
   * [Firefox OS でアプリを作るときに気をつけたい N 個のこと - by chikoski](http://www.slideshare.net/chikoski/20150529-firefoxosapptips)
   * [CSPの話〜FxOSチューン☆〜 by やぎはしゅ](http://www.slideshare.net/yagihashoo/cspfxos)
+* 2015/05/23: [Firefox OS STB ハッカソン](http://apply.triaws.com/)
+  * [Firefox OS App on STB](http://www.slideshare.net/dynamis/firefox-os-app-on-stb)
 * 2015/04/14: [関東 Firefox OS 勉強会 10th]()
   * [リクルートにおけるFirefox OSアプリ開発の取り組み～0.8人月で出来るアプリ!?～]()
   * Fx0 発売までの道のり - by やますけ - どこで公開されましたっけ？
@@ -38,8 +44,19 @@
   * [KDDI の Firefox OS への取り組みについて - by KDDI 石郷岡
   * [Firefox OS で Hello World - by masap]()
   * [Firefox OS でセンサーを触ってみよう - by masap]()
+* 2015/03/21: [Webセキュリティ・ハンズオン 〜攻撃して学ぶ、HTML5のセキュリティ〜](https://firefox-os.doorkeeper.jp/events/21218)
+  * (ハンズオン概要と事前課題)[https://drive.google.com/file/d/0Bw1n4kKdVB6SQW1tdW5LV3pTazA/view?pli=1]
+  * (サンプル SNS コード一式)[https://drive.google.com/file/d/0Bw1n4kKdVB6Sc2pWTGZkbHhpbHc/view?pli=1]
+  * (サンプル SNS の動かし方)[https://drive.google.com/file/d/0Bw1n4kKdVB6SQlBXaU1ncjB5Qk0/view?pli=1]  
+* 2015/03/16: [W3C/慶應 ウェブとテレビ デベロッパーミートアップ](http://www.w3.org/2015/03/10-webtvdev-meetup.html)
+  * [Firefox OS App on TV](http://www.slideshare.net/dynamis/firefox-os-app-on-tv)
+* 2015/03/12: [第55回 HTML5とか勉強会（大ライトニングトーク大会 with Web 26th Anniversary）](https://html5j.doorkeeper.jp/events/21718
+)
+  * [MWC 2015 Album - by dynamis](http://www.slideshare.net/dynamis/mwc-2015-album)
 * 2015/02/28: [Firefox OS アプリ作成ハンズオン](https://firefox-os.doorkeeper.jp/events/20401)
   * ？？？
+* 2015/02/25: [第54回 HTML5とか勉強会](https://html5j.doorkeeper.jp/events/20754)
+  * [Web of Technologies Again - by dynamis](http://www.slideshare.net/dynamis/web-of-technologies-again)
 * 2015/02/20: [Fx0 スペシャルナイトセミナー: ついに Firefox OS が日本にやって来た！ ー 関東 Firefox OS 勉強会 8th](https://firefox-os.doorkeeper.jp/events/20518)
   * [イベントレポート](http://fxos.org/reports/8th-jpeast-study-meeting-1/)
   * [Firefox OS NOW and NEXT](http://www.slideshare.net/dynamis/firefox-os-now-and-next)
@@ -58,6 +75,7 @@
   * Shibuya.XSS テクニカルトーク#5: [Welcome to the Black Hole of Bug Bounty Program Rebooted](http://www.slideshare.net/muneakinishimura/welcome-to-the-black-hole-of-bug-bounty-program-rebooted)
   * HTML5 Night: [Welcome to the Black Hole of Bug Bounty Program](http://www.slideshare.net/muneakinishimura/welcome-to-the-black-hole-of-bug-bounty-program)
 
+### 過去の日本語資料
 * 2015/01 以前のものは [モバイルクリエイターズの Wiki](https://sites.google.com/site/mcreatorjp/home/materials/firefox-os) などを参照してください。
 * 2013 年以前のものは [dynamis のメモ](https://github.com/dynamis/firefoxos/wiki/article) などを参照してください。
 
