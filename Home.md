@@ -5,7 +5,7 @@
 ### 書斎 (資料集)
 * [Firefox OS に関する講演スライドや資料](https://github.com/fxosorg/earth/wiki/Library)
 
-### How To メモ
+### お庭 (遊び場、Hacking メモ)
 * 最新の Firefox OS シミュレータ (Nightly ビルド)
 * Flame で最新 Firefox OS のテスト
 * Firefox OS アドオンの開発
