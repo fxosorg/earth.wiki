@@ -6,11 +6,11 @@ Flame の最新ファーム(2015/07/31 段階では [v18D_nightly_v3](https://de
 Flame を Nightly にアップデート
 ---------------------------
 手順は「[Flame を更新する](https://developer.mozilla.org/ja/Firefox_OS/Phone_guide/Flame/Updating_your_Flame)」に従ってください。  
-v18D_nightly_v3.zip という名前だけど、解凍すると v18D_nightly_v5 になるので注意！
+v18D_nightly_v4.zip をご利用ください。  
 ```{r, engine='bash', count_lines}
-# wget http://cds.w5v8t3u9.hwcdn.net/v18D_nightly_v3.zip
-# unzip v18D_nightly_v3.zip
-# cd v18D_nightly_v5
+# wget http://cds.w5v8t3u9.hwcdn.net/v18D_nightly_v4.zip
+# unzip v18D_nightly_v4.zip
+# cd v18D_nightly_v4
 # ./flash.sh
 ```
 
