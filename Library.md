@@ -11,6 +11,11 @@
 
 ### 日本語発表資料
 * 今後の勉強会などは [Doorkeeper](https://firefox-os.doorkeeper.jp/events) や [Google Group](https://groups.google.com/group/firefoxos) での告知をご確認ください。
+* 2015/08/08: 第2回 Firefox OS x Raspberry Pi ハンズオン(https://club-wot.doorkeeper.jp/events/27830)
+  * [FxOSハンズオン](http://ms.sandcats.io:6080/shared/TANngEI_4vhFhk920eh4NXnHsEvv4njSHGu7V_5-9e7)
+  * [FirefoxOSアプリハンズオン - 実機接続.1.1.pdf](https://drive.google.com/open?id=0BxUDIy95pWBqRDd1M2hqVjRfb2M)
+  * [Firefox OS 資料](http://is.gd/OK7IUt)
+  * [Raspberry Pi資料](https://github.com/KazukoShikiya/RaspPi_PWM_HandsOn)
 * 2015/07/27: [関東 Firefox OS 勉強会 12th](https://firefox-os.doorkeeper.jp/events/28397)
   * [Next step of Firefox OS - by dynamis](http://www.slideshare.net/dynamis/next-step-of-firefox-os)
   * [20150727 Development tools for Firefox OS apps - by Chiko](http://www.slideshare.net/chikoski/20150727-development-tools-for-firefox-os-apps)
