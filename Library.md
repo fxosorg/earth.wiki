@@ -39,14 +39,13 @@
   * [ギークスマホ「Fx0」の入手と運用 - by 可知 豊](http://www.slideshare.net/YutakaKachi/fx0)
 * 2015/04/10: Panasonic STB アプリハッカソン告知
   * [FirefoxOS搭載ケーブルSTB - Panasonic STB](http://apply.triaws.com/data/APJAM20150410.pdf)
-* 2015-03-17: [攻めるぞ WoT！スマホ以外にも広がる Firefox OS 特集！ ー 関東 Firefox OS 勉強会 9th](https://firefox-os.doorkeeper.jp/events/21216)
-  * [組み込み向けの Firefox OS と WebAPI - by masap](http://www.slideshare.net/honmamasashi1/firefox-os-for-embeddedsystem)
-  * [Fxos for Embedded Systems (English version) - by masap](http://www.slideshare.net/honmamasashi1/fxos-for-embedded-systems-english-version)
-  * [Open Hardware - Firefox OS 搭載組み込みボード - by Sekiguchi](http://www.slideshare.net/naokisekiguchi75/20150317-firefox-os-45977179)
-  * [Open Hardware - Firefox OS 搭載組み込みボード (English Version) - by Sekiguchi](http://www.slideshare.net/naokisekiguchi75/20150317-firefox-osstudymtgengver)
-  * Firefox OS 搭載ケーブル STB - 非公開。上記アプリハッカソン告知を参照
 * 2015/03/28: [Firefox OS アプリハンズオン supported by Gunma.web](https://gunmaweb.doorkeeper.jp/events/21025)
-  * 誰か探してきて。
+  * [[開催報告]Firefox OS アプリハンズオン supported by Gunma.web](http://gunma-web.org/?p=863)
+  * [Firefox OS とは？](http://www.slideshare.net/aoitan/20150317-gummaweb-firefox-os)
+  * [KDDI の Firefox OS に対する取り組み]
+  * [Firefox OS アプリの概要](http://www.slideshare.net/hayatohiratori/firefox-osgunmaweb)
+  * [ハンズオン1 Hello Worldまで](http://www.slideshare.net/chikoski/20150328-firefox-osapphandsonbygunmaweb)
+  * [ハンズオン2 お絵描きカメラアプリを作ろう]
 * 2015/03/28: [新潟 Firefox OS アプリハンズオン](https://firefox-os.doorkeeper.jp/events/21446)
   * [Firefox OS Now and Future - by dynamis](http://www.slideshare.net/dynamis/firefox-os-now-and-future)
   * [KDDI の Firefox OS への取り組みについて - by KDDI 石郷岡
@@ -56,6 +55,12 @@
   * (ハンズオン概要と事前課題)[https://drive.google.com/file/d/0Bw1n4kKdVB6SQW1tdW5LV3pTazA/view?pli=1]
   * (サンプル SNS コード一式)[https://drive.google.com/file/d/0Bw1n4kKdVB6Sc2pWTGZkbHhpbHc/view?pli=1]
   * (サンプル SNS の動かし方)[https://drive.google.com/file/d/0Bw1n4kKdVB6SQlBXaU1ncjB5Qk0/view?pli=1]  
+* 2015-03-17: [攻めるぞ WoT！スマホ以外にも広がる Firefox OS 特集！ ー 関東 Firefox OS 勉強会 9th](https://firefox-os.doorkeeper.jp/events/21216)
+  * [組み込み向けの Firefox OS と WebAPI - by masap](http://www.slideshare.net/honmamasashi1/firefox-os-for-embeddedsystem)
+  * [Fxos for Embedded Systems (English version) - by masap](http://www.slideshare.net/honmamasashi1/fxos-for-embedded-systems-english-version)
+  * [Open Hardware - Firefox OS 搭載組み込みボード - by Sekiguchi](http://www.slideshare.net/naokisekiguchi75/20150317-firefox-os-45977179)
+  * [Open Hardware - Firefox OS 搭載組み込みボード (English Version) - by Sekiguchi](http://www.slideshare.net/naokisekiguchi75/20150317-firefox-osstudymtgengver)
+  * Firefox OS 搭載ケーブル STB - 非公開。上記アプリハッカソン告知を参照
 * 2015/03/16: [W3C/慶應 ウェブとテレビ デベロッパーミートアップ](http://www.w3.org/2015/03/10-webtvdev-meetup.html)
   * [Firefox OS App on TV](http://www.slideshare.net/dynamis/firefox-os-app-on-tv)
 * 2015/03/12: [第55回 HTML5とか勉強会（大ライトニングトーク大会 with Web 26th Anniversary）](https://html5j.doorkeeper.jp/events/21718
