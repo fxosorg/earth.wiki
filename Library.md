@@ -30,6 +30,9 @@
   * [CSPの話〜FxOSチューン☆〜 by やぎはしゅ](http://www.slideshare.net/yagihashoo/cspfxos)
 * 2015/05/23: [Firefox OS STB ハッカソン](http://apply.triaws.com/)
   * [Firefox OS App on STB](http://www.slideshare.net/dynamis/firefox-os-app-on-stb)
+* 2015/04/26: Firefox OS and Raspberry Pi, WoT ハンズオン(https://atnd.org/events/64895)
+  * [Firefox OS 資料](http://is.gd/OK7IUt)
+  * [Raspberry Pi資料](https://github.com/KazukoShikiya/RaspPi_PWM_HandsOn)
 * 2015/04/14: [関東 Firefox OS 勉強会 10th]()
   * [リクルートにおけるFirefox OSアプリ開発の取り組み～0.8人月で出来るアプリ!?～]()
   * Fx0 発売までの道のり - by やますけ - どこで公開されましたっけ？
