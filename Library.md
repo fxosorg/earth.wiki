@@ -75,6 +75,12 @@
   * ？？？
 * 2015/02/25: [第54回 HTML5とか勉強会](https://html5j.doorkeeper.jp/events/20754)
   * [Web of Technologies Again - by dynamis](http://www.slideshare.net/dynamis/web-of-technologies-again)
+* 2015/02/23: [アプリ提供事業者向け Firefox OS セミナー 〜Firefox OS の可能性とアプリ開発のノウハウ〜](http://www.mozilla.jp/events/2015/seminar-0213/)
+  * [イベントレポート](http://www.mozilla.jp/events/2015/seminar-0213/report.html)
+  * [Firefox OS 概要 - by 安江秀介](http://www.mozilla.jp/static/docs/events/2015-seminar-0213/20150213-AboutFirefoxOS.pdf)
+  * [Firefox OS アプリ開発方法について - by 吉永満太朗](http://www.mozilla.jp/static/docs/events/2015-seminar-0213/20150213-FirefoxOSApps.pdf)
+  * [Firefox Marketplace におけるアプリの公開と管理について - by 清水智公](http://www.mozilla.jp/static/docs/events/2015-seminar-0213/20150213-Marketplace.pdf)
+  * 動画アーカイブやレポートも[イベントページ](http://www.mozilla.jp/events/2015/seminar-0213/)にあり
 * 2015/02/20: [Fx0 スペシャルナイトセミナー: ついに Firefox OS が日本にやって来た！ ー 関東 Firefox OS 勉強会 8th](https://firefox-os.doorkeeper.jp/events/20518)
   * [イベントレポート](http://fxos.org/reports/8th-jpeast-study-meeting-1/)
   * [Firefox OS NOW and NEXT](http://www.slideshare.net/dynamis/firefox-os-now-and-next)
@@ -98,6 +104,14 @@
   * [IDLリーディング webidl編 - by 藪下正美(@aoi_nagatsuki)](http://www.slideshare.net/aoitan/idl-webidl)
   * [IDLリーディング xpidl編 - by 藪下正美(@aoi_nagatsuki)](http://www.slideshare.net/aoitan/idl-xpidl)
   * [l10n.js Webアプリのローカライズ - by mar(@marsf)](http://mozilla.l10n.jp/~mar/pdf/FxOSCodeReadingMeetup%237_20140604%20-%20About%20l10n.js.pdf)
+* 2014/04/19: [Firefox Developers Conference 2014 in Kyoto](http://www.mozilla.jp/events/devcon/2014/kyoto/)
+  * [Keynote セッション：Leading in a Web App Ecosystem - by Rick Fant](http://www.mozilla.jp/static/docs/events/2014-fxdevcon-kyoto/unleash-the-future.pdf)
+  * [Firefox OS で創る新しい世界 - by 浅井智也](https://www.slideshare.net/dynamis/creating-the-future-with-firefox-os)
+  * [できる！スマホアプリ：Webからはじまるアプリ開発 - by 藪下正美](https://www.slideshare.net/aoitan/web-33663950)
+  * [PhoneGapでハイブリッド開発 for Firefox OS - by Andy Hall](http://www.slideshare.net/fenomas1/phonegap-for-firefox-os)
+  * [Monacaで作るFirefox OS対応HTML5アプリ - by 田中正裕](http://www.slideshare.net/monaca_mobi/monacafirefox-oshtml5)
+  * [Web∩アプリ - by 清水智公](http://www.slideshare.net/chikoski/20140419-devconkyoto)
+  * 動画アーカイブなどは[イベントページ](http://www.mozilla.jp/events/devcon/2014/kyoto/)を参照
 * 2014/02/28: [Enterprise x HTML5 Web Application Conference 2014](http://conference.html5biz.org/2014spring/)
   * [Webアプリ開発者のためのHTML5セキュリティ入門](http://www.slideshare.net/muneakinishimura/webhtml5-31749532)
 * 連載: [セキュリティバグ報奨金](https://www.mozilla.org/en-US/security/bug-bounty/)
