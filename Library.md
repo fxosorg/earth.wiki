@@ -111,6 +111,8 @@
   * [PhoneGapでハイブリッド開発 for Firefox OS - by Andy Hall](http://www.slideshare.net/fenomas1/phonegap-for-firefox-os)
   * [Monacaで作るFirefox OS対応HTML5アプリ - by 田中正裕](http://www.slideshare.net/monaca_mobi/monacafirefox-oshtml5)
   * [Web∩アプリ - by 清水智公](http://www.slideshare.net/chikoski/20140419-devconkyoto)
+  * [カラー絵文字 - by mkato](http://www.slideshare.net/djraven/emoji-33711399)
+  * [FirefoxOS を AndroidStick で動かしてみた - by K.Hayashi](http://www.slideshare.net/kuni6800/firefox-onandroidstick-20140419)
   * 動画アーカイブなどは[イベントページ](http://www.mozilla.jp/events/devcon/2014/kyoto/)を参照
 * 2014/02/28: [Enterprise x HTML5 Web Application Conference 2014](http://conference.html5biz.org/2014spring/)
   * [Webアプリ開発者のためのHTML5セキュリティ入門](http://www.slideshare.net/muneakinishimura/webhtml5-31749532)
