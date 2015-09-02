@@ -11,13 +11,13 @@
 
 ### 日本語発表資料
 * 今後の勉強会などは [Doorkeeper](https://firefox-os.doorkeeper.jp/events) や [Google Group](https://groups.google.com/group/firefoxos) での告知をご確認ください。
-* 2015/08/29: 中国Firefox OS勉強会 3rd(https://firefox-os.doorkeeper.jp/events/28025)
+* 2015/08/29: [中国Firefox OS勉強会 3rd](https://firefox-os.doorkeeper.jp/events/28025)
   * [Web屋から見たFirefox OS](http://is.gd/scOVYl)
   * [組み込み屋さんから見たFirefox OS](http://is.gd/FNuOGT)
-* 2015/08/22: 2015 OSC島根(http://www.ospn.jp/osc2015-shimane/)
+* 2015/08/22: [2015 OSC島根](http://www.ospn.jp/osc2015-shimane/)
   * [これからはじめる人のためのFirefox OS入門](http://www.slideshare.net/chikoski/20150822-oscshimane)
   * [Firefox と コミュニティ](http://is.gd/umVyTa)
-* 2015/08/08: 第2回 Firefox OS x Raspberry Pi ハンズオン(https://club-wot.doorkeeper.jp/events/27830)
+* 2015/08/08: [第2回 Firefox OS x Raspberry Pi ハンズオン](https://club-wot.doorkeeper.jp/events/27830)
   * [FxOSハンズオン](http://ms.sandcats.io:6080/shared/TANngEI_4vhFhk920eh4NXnHsEvv4njSHGu7V_5-9e7)
   * [FirefoxOSアプリハンズオン - 実機接続.1.1.pdf](https://drive.google.com/open?id=0BxUDIy95pWBqRDd1M2hqVjRfb2M)
   * [Firefox OS 資料](http://is.gd/OK7IUt)
