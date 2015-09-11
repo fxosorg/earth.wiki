@@ -39,8 +39,8 @@
 * 2015/04/26: Firefox OS and Raspberry Pi, WoT ハンズオン(https://atnd.org/events/64895)
   * [Firefox OS 資料](http://is.gd/OK7IUt)
   * [Raspberry Pi資料](https://github.com/KazukoShikiya/RaspPi_PWM_HandsOn)
-* 2015/04/14: [関東 Firefox OS 勉強会 10th]()
-  * [リクルートにおけるFirefox OSアプリ開発の取り組み～0.8人月で出来るアプリ!?～]()
+* 2015/04/14: [関東 Firefox OS 勉強会 10th](https://firefox-os.doorkeeper.jp/events/22356)
+  * [リクルートにおけるFirefox OSアプリ開発の取り組み～0.8人月で出来るアプリ!?～](http://www.slideshare.net/recruitcojp/developers-summit-2015-firefox-os)
   * Fx0 発売までの道のり - by やますけ - どこで公開されましたっけ？
   * [ギークスマホ「Fx0」の入手と運用 - by 可知 豊](http://www.slideshare.net/YutakaKachi/fx0)
 * 2015/04/11 FxOSコードリーディングミートアップ＃１６(https://firefox-os.doorkeeper.jp/events/22553)
