@@ -10,7 +10,7 @@
 * [OS 開発者向け](http://fxos.org/hacks/)
 
 ### 日本語発表資料
-* 今後の勉強会などは [Doorkeeper](https://firefox-os.doorkeeper.jp/events) や [Google Group](https://groups.google.com/group/firefoxos) での告知をご確認ください。
+* **今後の勉強会の計画については [Doorkeeper](https://firefox-os.doorkeeper.jp/events) や [Google Group](https://groups.google.com/group/firefoxos) での告知をご確認ください。**
 * 2015/08/29: [中国Firefox OS勉強会 3rd](https://firefox-os.doorkeeper.jp/events/28025)
   * [Web屋から見たFirefox OS](http://is.gd/scOVYl)
   * [組み込み屋さんから見たFirefox OS](http://is.gd/FNuOGT)
