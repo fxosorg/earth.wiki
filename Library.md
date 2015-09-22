@@ -11,6 +11,11 @@
 
 ### 日本語発表資料
 * **今後の勉強会の計画については [Doorkeeper](https://firefox-os.doorkeeper.jp/events) や [Google Group](https://groups.google.com/group/firefoxos) での告知をご確認ください。**
+* 2015/09/19: [FxOSコードリーディングミートアップ＃２１](https://firefox-os.doorkeeper.jp/events/31172)
+  * [Firefox OSアーキテクチャクイックツアー - 追記版](http://www.slideshare.net/aoitan/crm21-aoitan-firefox-osarchitecturequicktour)
+  * [Firefox OSを使ってFPV戦車を作った話](http://www.slideshare.net/hayatohiratori/firefox-osfpv-52956375)
+  * [3日で作る Firefox OS アプリ](http://mozilla.l10n.jp/~mar/pdf/FxOSCodeReadingMeetup%2321_20150919%20-%20FirefoxOS%20app%20in%203days.pdf)
+    * [アプリのソースコード](https://github.com/marsf/Protractor2D)
 * 2015/08/29: [中国Firefox OS勉強会 3rd](https://firefox-os.doorkeeper.jp/events/28025)
   * [Web屋から見たFirefox OS](http://is.gd/scOVYl)
   * [組み込み屋さんから見たFirefox OS](http://is.gd/FNuOGT)
