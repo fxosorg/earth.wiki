@@ -11,11 +11,16 @@
 
 ### 日本語発表資料
 * **今後の勉強会の計画については [Doorkeeper](https://firefox-os.doorkeeper.jp/events) や [Google Group](https://groups.google.com/group/firefoxos) での告知をご確認ください。**
+* 2015/10/07: [Gecko Inside #3](https://firefox-os.doorkeeper.jp/events/32350)
+  * [GeckoのDOMイベント処理の実装](http://www.slideshare.net/masayukinakano560/geckodom-gecko-inside-ver)
 * 2015/09/19: [FxOSコードリーディングミートアップ＃２１](https://firefox-os.doorkeeper.jp/events/31172)
   * [Firefox OSアーキテクチャクイックツアー - 追記版](http://www.slideshare.net/aoitan/crm21-aoitan-firefox-osarchitecturequicktour)
   * [Firefox OSを使ってFPV戦車を作った話](http://www.slideshare.net/hayatohiratori/firefox-osfpv-52956375)
   * [3日で作る Firefox OS アプリ](http://mozilla.l10n.jp/~mar/pdf/FxOSCodeReadingMeetup%2321_20150919%20-%20FirefoxOS%20app%20in%203days.pdf)
     * [アプリのソースコード](https://github.com/marsf/Protractor2D)
+* 2015/09/08: [Gecko Inside #2](https://firefox-os.doorkeeper.jp/events/29670)
+  * [ファジングと Mozilla: 2015](http://nth10sd.github.io/2015-Fuzzing-and-Mozilla/?full=&lang=ja-JP#cover)
+  * Smart TV で追加された API の内部実装と、アプリ開発用シミュレータでの TV Manager API 内部構造の説明
 * 2015/08/29: [中国Firefox OS勉強会 3rd](https://firefox-os.doorkeeper.jp/events/28025)
   * [Web屋から見たFirefox OS](http://is.gd/scOVYl)
   * [組み込み屋さんから見たFirefox OS](http://is.gd/FNuOGT)
@@ -27,6 +32,8 @@
   * [FirefoxOSアプリハンズオン - 実機接続.1.1.pdf](https://drive.google.com/open?id=0BxUDIy95pWBqRDd1M2hqVjRfb2M)
   * [Firefox OS 資料](http://is.gd/OK7IUt)
   * [Raspberry Pi資料](https://github.com/KazukoShikiya/RaspPi_PWM_HandsOn)
+* 2015/08/05: [Gecko Inside #1](https://firefox-os.doorkeeper.jp/events/28208)
+  * [e10sとアプリ間通信](http://www.slideshare.net/djraven/e10s)
 * 2015/07/27: [関東 Firefox OS 勉強会 12th](https://firefox-os.doorkeeper.jp/events/28397)
   * [Next step of Firefox OS - by dynamis](http://www.slideshare.net/dynamis/next-step-of-firefox-os)
   * [20150727 Development tools for Firefox OS apps - by Chiko](http://www.slideshare.net/chikoski/20150727-development-tools-for-firefox-os-apps)
