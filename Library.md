@@ -20,7 +20,7 @@
     * [アプリのソースコード](https://github.com/marsf/Protractor2D)
 * 2015/09/08: [Gecko Inside #2](https://firefox-os.doorkeeper.jp/events/29670)
   * [ファジングと Mozilla: 2015](http://nth10sd.github.io/2015-Fuzzing-and-Mozilla/?full=&lang=ja-JP#cover)
-  * Smart TV で追加された API の内部実装と、アプリ開発用シミュレータでの TV Manager API 内部構造の説明
+  * [Smart TV で追加された API の内部実装と、アプリ開発用シミュレータでの TV Manager API 内部構造の説明](https://docs.google.com/presentation/d/1tLchMVf95zjSbaz7z6cMiPogXmjv8g0H7sSsnw3DB0E/edit?usp=sharing)
 * 2015/08/29: [中国Firefox OS勉強会 3rd](https://firefox-os.doorkeeper.jp/events/28025)
   * [Web屋から見たFirefox OS](http://is.gd/scOVYl)
   * [組み込み屋さんから見たFirefox OS](http://is.gd/FNuOGT)
