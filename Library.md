@@ -33,7 +33,7 @@
   * [Firefox OS 資料](http://is.gd/OK7IUt)
   * [Raspberry Pi資料](https://github.com/KazukoShikiya/RaspPi_PWM_HandsOn)
 * 2015/08/05: [Gecko Inside #1](https://firefox-os.doorkeeper.jp/events/28208)
-  * [e10sとアプリ間通信](http://www.slideshare.net/djraven/e10s)
+  * [Multi-process Firefox](https://docs.google.com/presentation/d/1ilR3617AfoxGPzq6qTTUSVC-ixvlzYogSEpN_AqzbBs)
 * 2015/07/27: [関東 Firefox OS 勉強会 12th](https://firefox-os.doorkeeper.jp/events/28397)
   * [Next step of Firefox OS - by dynamis](http://www.slideshare.net/dynamis/next-step-of-firefox-os)
   * [20150727 Development tools for Firefox OS apps - by Chiko](http://www.slideshare.net/chikoski/20150727-development-tools-for-firefox-os-apps)
