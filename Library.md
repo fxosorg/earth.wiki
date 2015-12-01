@@ -11,6 +11,8 @@
 
 ### 日本語発表資料
 * **今後の勉強会の計画については [Doorkeeper](https://firefox-os.doorkeeper.jp/events) や [Google Group](https://groups.google.com/group/firefoxos) での告知をご確認ください。**
+* 2015/11/28: [Firefox OS ハンズオン in 米子](https://firefox-os.doorkeeper.jp/events/33432)
+  * [Firefox OS アプリ開発ハンズオン](http://www.slideshare.net/chikoski/20151128-firefoxoshandson)
 * 2015/10/07: [Gecko Inside #3](https://firefox-os.doorkeeper.jp/events/32350)
   * [GeckoのDOMイベント処理の実装](http://www.slideshare.net/masayukinakano560/geckodom-gecko-inside-ver)
 * 2015/09/19: [FxOSコードリーディングミートアップ＃２１](https://firefox-os.doorkeeper.jp/events/31172)
