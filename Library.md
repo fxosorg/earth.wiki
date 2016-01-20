@@ -11,7 +11,7 @@
 
 ### 日本語発表資料
 * **今後の勉強会の計画については [Doorkeeper](https://firefox-os.doorkeeper.jp/events) や [Google Group](https://groups.google.com/group/firefoxos) での告知をご確認ください。**
-* 2015/10/07: [Gecko Inside #5](https://firefox-os.doorkeeper.jp/events/37268)
+* 2016/1/19: [Gecko Inside #5](https://firefox-os.doorkeeper.jp/events/37268)
   * [Geckoのアニメ](http://hiikezoe.github.io/Animations-inside-of-Gecko/animations.html?lang=)
   * [早送りされたビデオ](http://hiikezoe.github.io/Animations-inside-of-Gecko/animations-flow.html)
 * 2015/11/28: [Firefox OS ハンズオン in 米子](https://firefox-os.doorkeeper.jp/events/33432)
