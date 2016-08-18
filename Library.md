@@ -10,7 +10,7 @@
 * [OS 開発者向け](http://fxos.org/hacks/)
 
 ### 日本語発表資料
-* **今後の勉強会の計画については [Doorkeeper](https://firefox-os.doorkeeper.jp/events) や [Google Group](https://groups.google.com/group/firefoxos) での告知をご確認ください。**
+* **今後の勉強会の計画については [Doorkeeper](https://mozilla.doorkeeper.jp/events) での告知をご確認ください。**
 * 2016/1/19: [Gecko Inside #5](https://firefox-os.doorkeeper.jp/events/37268)
   * [Geckoのアニメ](http://hiikezoe.github.io/Animations-inside-of-Gecko/animations.html?lang=)
   * [早送りされたビデオ](http://hiikezoe.github.io/Animations-inside-of-Gecko/animations-flow.html)
