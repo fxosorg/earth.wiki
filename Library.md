@@ -103,7 +103,7 @@
 * 2015/02/23: [アプリ提供事業者向け Firefox OS セミナー 〜Firefox OS の可能性とアプリ開発のノウハウ〜](http://www.mozilla.jp/events/2015/seminar-0213/)
   * [イベントレポート](http://www.mozilla.jp/events/2015/seminar-0213/report.html)
   * [Firefox OS 概要 - by 安江秀介](http://www.mozilla.jp/static/docs/events/2015-seminar-0213/20150213-AboutFirefoxOS.pdf)
-  * [Firefox OS アプリ開発方法について - by 吉永満太朗](http://www.mozilla.jp/static/docs/events/2015-seminar-0213/20150213-FirefoxOSApps.pdf)
+  * [Firefox OS アプリ開発方法について］（http://www.mozilla.jp/static/docs/events/2015-seminar-0213/20150213-FirefoxOSApps.pdf)
   * [Firefox Marketplace におけるアプリの公開と管理について - by 清水智公](http://www.mozilla.jp/static/docs/events/2015-seminar-0213/20150213-Marketplace.pdf)
   * 動画アーカイブやレポートも[イベントページ](http://www.mozilla.jp/events/2015/seminar-0213/)にあり
 * 2015/02/20: [Fx0 スペシャルナイトセミナー: ついに Firefox OS が日本にやって来た！ ー 関東 Firefox OS 勉強会 8th](https://firefox-os.doorkeeper.jp/events/20518)
